@@ -1,0 +1,2 @@
+include benchmark.py
+recursive-include tests *.py *.npz
